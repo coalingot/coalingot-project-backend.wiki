@@ -89,6 +89,8 @@ body
 	"endDate": TimeStamp
 }
 ```
+response
+Item has been posted
 
 example
 ```
