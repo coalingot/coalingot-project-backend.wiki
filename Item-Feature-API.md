@@ -81,7 +81,6 @@ pre-require: need to perform authentication
 body
 ```
 {
-	"itemId": Integer,
 	"itemName": String,
 	"itemImage": String,
 	"itemDescription": String,
