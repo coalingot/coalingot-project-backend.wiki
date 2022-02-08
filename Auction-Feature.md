@@ -91,3 +91,37 @@ http://localhost:8080/items/end-acution/1
 	"price": 15.5
 }
 ```
+
+# See auction history
+[GET] : http://localhost:8080/auctionList/{UserId}
+
+example
+http://localhost:8080/auctionList/1
+
+```
+{
+	"username": "Coal123",
+	"firstname": "Coal",
+	"lastname": "Ingot",
+	"own": [
+		{
+			"itemId": 1,
+			"itemName": "Item 1",
+			"itemImage": "https://randomwordgenerator.com/img/picture-generator/52e2d64a4851a514f1dc8460962e33791c3ad6e04e507441722978d6944acc_640.jpg",
+			"itemDescription": "It is an item number 1",
+			"price": 1.2
+		}
+	],
+	"history": [
+		{
+			"auctionUser": {
+				"username": "Coal123",
+				"email": "Coal@ingot.com"
+			},
+			"submitPrice": 300.0,
+			"submitAt": "2022-02-08T04:33:05.899+00:00",
+			"auctionId": null
+		}
+	]
+}
+```
