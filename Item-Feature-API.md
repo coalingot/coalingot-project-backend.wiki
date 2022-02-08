@@ -6,8 +6,7 @@
 	"itemName": String,
 	"itemImage": String,
 	"itemDescription": String,
-	"startPrice": double,
-	"endDate": TimeStamp
+	"price": double
 }
 ```
 
